@@ -1175,7 +1175,7 @@ const TEAM = [
   ["Colaboradores", [
     ["Bianca Braga Frade, M.Sc.", "Doutoranda (PCM/UFRJ) · regeneração óssea e envelhecimento", "8515386850227587", "fotos/equipe/bianca.jpg"],
     ["Jhulya Zanfolin", "Colaboradora", "0278597175715451", "fotos/equipe/jhulya.jpg"],
-    ["Fenícia Brito", "Colaboradora", "", ""],
+    ["Fenícia Brito", "Colaboradora", "3540770573187128", "fotos/equipe/fenicia.jpg"],
   ]],
 ];
 const ALUMNI = [
@@ -1227,7 +1227,7 @@ const card = ([n, r, id, img], grey) => {
   return id ? `<a class="member"${tone} href="${L(id)}" target="_blank" rel="noopener" title="Abrir currículo Lattes">${inner}</a>` : `<div class="member"${tone}>${inner}</div>`;
 };
 document.getElementById('team').innerHTML = TEAM.map(([g, ps]) => `<div class="team-group"><h3>${g} · ${ps.length}</h3><div class="team">${ps.map(p => card(p)).join('')}</div></div>`).join('');
-document.getElementById('plat-team').innerHTML = [["Nicole Scherer, Ph.D.", "Tecnologista · responsável pela plataforma", "3555370764574908", "fotos/equipe/nicole.jpg"], ["Fenícia Brito", "", "", ""]].map(p => card(p)).join('');
+document.getElementById('plat-team').innerHTML = [["Nicole Scherer, Ph.D.", "Tecnologista · responsável pela plataforma", "3555370764574908", "fotos/equipe/nicole.jpg"], ["Fenícia Brito", "", "3540770573187128", "fotos/equipe/fenicia.jpg"]].map(p => card(p)).join('');
 document.getElementById('alumni').innerHTML = ALUMNI.map(p => card(p, true)).join('');
 
   // Galeria de fotos de extensão: [arquivo em fotos/extensao/, legenda PT, legenda EN]
